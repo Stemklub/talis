@@ -57,6 +57,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cu);outline-offset:
 .hero{padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,96px);background:linear-gradient(180deg,var(--bg),var(--alt))}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero blockquote{margin:28px 0 32px;padding-left:18px;border-left:3px solid var(--cu);font-size:19px;color:var(--soft)}
+.slogan{font:600 italic clamp(26px,2.6vw,32px)/1.1 Cormorant,serif;color:var(--cu);margin:-8px 0 28px}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 .pic{position:relative;padding:0 0 40px 40px}
 .arch{border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:9/11;box-shadow:0 30px 60px -30px #8F523380}
@@ -147,6 +148,7 @@ details p{color:var(--soft);margin:10px 0 0;max-width:70ch}
 footer{background:var(--alt);padding:48px 0;font-size:15px;color:var(--soft)}
 footer .w{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
 footer .brand{font-size:22px}
+.fs{font:600 italic 22px Cormorant,serif;color:var(--cu)}
 
 .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
@@ -181,6 +183,7 @@ footer .brand{font-size:22px}
       <h1 data-en="Jewelry that knows what to do when you can’t.">Nakit koji zna šta da radi kad tebi pozli.</h1>
       <p class="lead" data-en="Talis is handmade jewelry for young people living with type 1 diabetes, epilepsy, severe allergies or asthma. It looks like a unique piece of jewelry, not a medical tag. In an emergency, it becomes a first-aid guide.">Talis je ručno rađen nakit za mlade koji žive sa dijabetesom tipa 1, epilepsijom, teškim alergijama ili astmom. Izgleda kao unikatan komad nakita, a ne kao medicinska pločica. U hitnoj situaciji postaje vodič za prvu pomoć.</p>
       <blockquote data-en="Talis doesn’t brief the ambulance.&lt;br&gt;It guides the friend beside you.">Talis ne informiše hitnu pomoć.<br>Vodi drugaricu koja je pored tebe.</blockquote>
+      <p class="slogan" data-en="Become someone’s hero.">Postani nečiji heroj.</p>
       <div class="row">
         <a class="btn" href="#kako" data-en="How it helps">Kako pomaže</a>
         <a class="btn o" href="#video" data-en="Watch the video">Pogledaj video</a>
@@ -345,6 +348,7 @@ footer .brand{font-size:22px}
 <footer>
   <div class="w">
     <a class="brand" href="#top"><img src="assets/znak.png" alt="">TALIS</a>
+    <span class="fs" data-en="Become someone’s hero.">Postani nečiji heroj.</span>
     <span data-en="Student company · Secondary School of Economics and Hospitality, Bar · JA Montenegro · Gen-E 2027">Učenička kompanija · JU Srednja ekonomsko-ugostiteljska škola Bar · JA Montenegro · Gen-E 2027</span>
     <span>© 2026 Talis</span>
   </div>
